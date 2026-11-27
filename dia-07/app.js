@@ -173,6 +173,13 @@
   }
   function animar(slide) { ubicar(slide); gifs.forEach((a, s) => s === slide ? a.play() : a.pause()); }
 
+  // ── Botones fijos: volver al menú de días y ver todas las diapositivas ──
+  const nav = document.createElement('nav'); nav.className = 'menu-fijo';
+  nav.innerHTML = '<a href="../" title="Volver al menú de clases"><i class="fa-solid fa-house"></i><span>Menú</span></a>' +
+    '<button type="button" title="Ver todas las diapositivas (Esc)"><i class="fa-solid fa-table-cells"></i><span>Diapositivas</span></button>';
+  nav.querySelector('button').addEventListener('click', () => Reveal.toggleOverview());
+  document.body.appendChild(nav);
+
   // ── Reveal ──
   Reveal.initialize({
     width: 1200, height: 675, margin: 0.02, center: false, hash: true,

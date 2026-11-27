@@ -491,3 +491,11 @@ html,body{background:#fff;}
 /* ── GIF animado por diapositiva ── */
 .reveal .slides > section > .gif{position:absolute;right:28px;bottom:34px;width:150px;height:150px;pointer-events:none;z-index:5;filter:drop-shadow(0 8px 14px rgba(0,0,0,.18));}
 .reveal .slides > section.quiz > .gif{right:40px;bottom:40px;width:170px;height:170px;}
+
+/* ── Botones fijos: menú y vista general ── */
+.menu-fijo{position:fixed;left:14px;bottom:14px;z-index:40;display:flex;gap:8px;opacity:.55;transition:opacity .2s;}
+.menu-fijo:hover{opacity:1;}
+.menu-fijo a,.menu-fijo button{display:flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:22px;border:0;background:#28367F;color:#fff;font:600 14px Inter,sans-serif;text-decoration:none;cursor:pointer;box-shadow:0 4px 14px rgba(28,39,102,.25);}
+.menu-fijo a:hover,.menu-fijo button:hover{background:#95C11F;color:#15210a;}
+.menu-fijo span{display:none;}
+.menu-fijo:hover span{display:inline;}
