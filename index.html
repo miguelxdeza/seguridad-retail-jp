@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agente de Seguridad Retail</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+:root{--azul:#28367F;--azul2:#1c2766;--verde:#95C11F;--verde2:#6f9412;--naranja:#F39200;--tinta:#1d2340;--gris:#5b6380;--claro:#f3f5fb;--borde:#e2e6f2;}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--tinta);font-family:Inter,system-ui,sans-serif}
+header{background:linear-gradient(135deg,var(--azul2),var(--azul));color:#fff;padding:20px 16px 56px}
+.top{max-width:1000px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.top img{height:44px;background:#fff;border-radius:8px;padding:4px 8px}
+.hero{max-width:1000px;margin:36px auto 0}
+.kicker{font:600 14px Inter;letter-spacing:2px;text-transform:uppercase;color:var(--verde);margin:0}
+h1{font:800 clamp(28px,5vw,46px)/1.1 Poppins;margin:8px 0 10px}
+.hero p{margin:0;opacity:.9;font-size:17px}
+main{max-width:1000px;margin:-32px auto 40px;padding:0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.dia{display:flex;flex-direction:column;gap:8px;background:#fff;border:1px solid var(--borde);border-radius:16px;padding:20px;box-shadow:0 10px 30px rgba(28,39,102,.10);text-decoration:none;color:inherit;transition:transform .2s,box-shadow .2s;min-height:190px}
+a.dia:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(28,39,102,.18)}
+.dia .n{font:800 15px Poppins;color:#fff;background:var(--azul);border-radius:30px;padding:4px 14px;align-self:flex-start}
+a.dia .n{background:var(--verde2)}
+.dia h2{font:700 18px/1.3 Poppins;color:var(--azul);margin:4px 0 0}
+.dia .sd{font-size:14px;color:var(--gris)}
+.dia .pie{margin-top:auto;display:flex;justify-content:space-between;align-items:center;font-size:14px;color:var(--gris)}
+.dia .ir{font-weight:600;color:var(--verde2)}
+.dia.prox{opacity:.6;box-shadow:none;background:var(--claro)}
+.ayuda{margin-top:28px;background:var(--claro);border-left:6px solid var(--verde);border-radius:0 12px 12px 0;padding:14px 18px;font-size:15px;color:var(--gris)}
+.ayuda b{color:var(--azul)}
+footer{text-align:center;color:var(--gris);font-size:13px;padding:0 16px 30px}
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <img src="dia-07/assets/logos/mtpe.jpg" alt="Ministerio de Trabajo y Promoción del Empleo">
+    <img src="dia-07/assets/logos/jovenes-productivos.png" alt="Jóvenes Productivos">
+  </div>
+  <div class="hero">
+    <p class="kicker">Jóvenes Productivos 2026 · Módulo 2</p>
+    <h1>Agente de Seguridad para Tiendas Retail</h1>
+    <p>Presentaciones de clase · Competencias técnicas · Docente: Ing. Elliot</p>
+  </div>
+</header>
+<main>
+  <div class="grid" id="dias"></div>
+  <div class="ayuda"><b>Atajos:</b> flechas o espacio para avanzar · <b>F</b> pantalla completa · <b>Esc</b> vista general · <b>S</b> notas del docente</div>
+</main>
+<footer>Programa Nacional de Empleo Jóvenes Productivos · Convenio 006-2026-MTPE/PNEJ</footer>
+<script>
+// listo: true cuando la carpeta dia-XX ya está publicada
+const DIAS = [
+  { d: 7,  sd: '13–14', t: 'Mapeo de amenazas y vulnerabilidades · Deberes, funciones y prohibiciones', f: 'Sáb 28 nov', listo: true },
+  { d: 8,  sd: '15–16', t: 'Entorno ofimático · Formatos digitales de control de ingresos', f: 'Lun 30 nov' },
+  { d: 9,  sd: '17–18', t: 'Digitación veloz (DNI, placas) · Bitácoras digitales y ciberseguridad', f: 'Mar 1 dic' },
+  { d: 10, sd: '19–20', t: 'Correo corporativo y alertas tempranas · Informes de ocurrencias', f: 'Mié 2 dic' },
+  { d: 11, sd: '21–22', t: 'Reportes del sistema de monitoreo · Radio: códigos y modulación', f: 'Jue 3 dic' },
+  { d: 12, sd: '23–24', t: 'Evacuación y control de multitudes · Primeros auxilios y RCP', f: 'Vie 4 dic' },
+  { d: 13, sd: '25–26', t: 'Control de accesos e inspección de mochilas · Tickets, devoluciones y aforo', f: 'Sáb 5 dic' },
+  { d: 14, sd: '27–28', t: 'Proveedores y contratistas · Prevención de pérdidas, merma y retención', f: 'Lun 7 dic' },
+  { d: 15, sd: '29–30', t: 'Imagen y atención al cliente · Desescalamiento verbal y conflictos', f: 'Por confirmar' }
+];
+document.getElementById('dias').innerHTML = DIAS.map(x => {
+  const n = String(x.d).padStart(2, '0');
+  const body = `<span class="n">Día ${x.d}</span><h2>${x.t}</h2><span class="sd">Secuencias didácticas ${x.sd}</span>` +
+    `<div class="pie"><span><i class="fa-regular fa-calendar"></i> ${x.f}</span>${x.listo ? '<span class="ir">Abrir <i class="fa-solid fa-arrow-right"></i></span>' : '<span>Próximamente</span>'}</div>`;
+  return x.listo ? `<a class="dia" href="dia-${n}/">${body}</a>` : `<div class="dia prox">${body}</div>`;
+}).join('');
+</script>
+</body>
+</html>
