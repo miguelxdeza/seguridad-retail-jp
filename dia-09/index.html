@@ -1,0 +1,976 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Día 9 · Agente de Seguridad Retail</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="estilo.css?v=1">
+<link rel="stylesheet" href="sim.css?v=2">
+<link rel="stylesheet" href="dia09.css?v=3">
+</head>
+<body>
+<div class="reveal"><div class="slides">
+
+<!-- ═════════════ PORTADA ═════════════ -->
+<section class="sin-header portada" data-background-color="#ffffff">
+  <div class="portada-caja anim-zoom">
+    <p class="kicker">Programa Nacional de Empleo</p>
+    <h1>Jóvenes Productivos</h1>
+    <p class="anio">2026</p>
+  </div>
+  <div class="barras-verdes"><span></span><span></span></div>
+  <div class="portada-logos">
+    <img src="assets/logos/mtpe.jpg" alt="Ministerio de Trabajo y Promoción del Empleo">
+    <img src="assets/logos/jovenes-productivos.png" alt="Jóvenes Productivos">
+  </div>
+</section>
+
+<section class="sin-header portada" data-background-color="#ffffff">
+  <div class="portada-caja curso anim-zoom">
+    <p class="kicker">Capacitación · Inserción directa</p>
+    <h1 class="h-curso">AGENTE DE SEGURIDAD<br>PARA TIENDAS RETAIL</h1>
+    <p class="anio">Módulo 2 · Competencias Técnicas &nbsp;|&nbsp; <b>DÍA 9</b></p>
+    <p class="docente">Docente: Ing. Elliott Luna</p>
+  </div>
+  <div class="barras-verdes"><span></span><span></span></div>
+  <div class="portada-logos">
+    <img src="assets/logos/mtpe.jpg" alt="MTPE">
+    <img src="assets/logos/jovenes-productivos.png" alt="Jóvenes Productivos">
+  </div>
+</section>
+
+<!-- ═════════════ RUTA ═════════════ -->
+<section data-gif="1f680">
+  <h2 class="titulo">Ruta del día <span class="chip">≈ 5 horas</span></h2>
+  <div class="ruta">
+    <div class="parada fragment fade-up"><i class="fa-solid fa-hand"></i><b>Bienvenida y repaso</b><small>15 min</small></div>
+    <div class="parada fragment fade-up azul"><i class="fa-solid fa-keyboard"></i><b>SD 17 · Digitación veloz de DNI y placas</b><small>≈ 120 min · con prueba cronometrada</small></div>
+    <div class="parada fragment fade-up"><i class="fa-solid fa-mug-hot"></i><b>Pausa activa</b><small>15 min</small></div>
+    <div class="parada fragment fade-up azul"><i class="fa-solid fa-shield-halved"></i><b>SD 18 · Bitácoras digitales y ciberseguridad</b><small>≈ 120 min · con lista de cotejo</small></div>
+    <div class="parada fragment fade-up verde"><i class="fa-solid fa-laptop-code"></i><b>Práctica en computadora</b><small>dentro de cada SD</small></div>
+    <div class="parada fragment fade-up"><i class="fa-solid fa-trophy"></i><b>Reto final y cierre</b><small>20 min</small></div>
+  </div>
+  <aside class="notes">Día muy práctico. Las diapositivas de digitación y bitácora son interactivas: se escribe directamente en ellas (las flechas del teclado no cambian de diapositiva mientras se escribe en un cuadro; haga clic fuera del cuadro para volver a avanzar). Si no hay laboratorio, los alumnos pueden practicar en el celular con Word o Google Docs.</aside>
+</section>
+
+<section data-gif="1f3af">
+  <h2 class="titulo">¿Qué lograremos hoy?</h2>
+  <div class="grid3">
+    <div class="card fragment fade-up"><div class="ico-c azul"><i class="fa-solid fa-keyboard"></i></div><h3>Digitar</h3><p>Registrar <b>DNI, placas y nombres</b> rápido y <b>sin errores</b>, con los dedos en su lugar.</p></div>
+    <div class="card fragment fade-up"><div class="ico-c verde"><i class="fa-solid fa-book-open"></i></div><h3>Registrar</h3><p>Llevar una <b>bitácora digital</b> del turno: ordenada, objetiva y con hora exacta.</p></div>
+    <div class="card fragment fade-up"><div class="ico-c naranja"><i class="fa-solid fa-user-lock"></i></div><h3>Proteger</h3><p>Aplicar las reglas de <b>ciberseguridad</b>: claves fuertes, <kbd>⊞ Win</kbd>+<kbd>L</kbd>, USB y correos sospechosos.</p></div>
+  </div>
+  <blockquote class="principio fragment zoom-in"><i class="fa-solid fa-quote-left"></i> En hora pico, el agente que digita rápido <b>mantiene la fila en movimiento</b>; el que digita bien <b>deja una evidencia confiable</b>. Hoy buscamos las dos cosas.</blockquote>
+</section>
+
+<section data-gif="1f914">
+  <h2 class="titulo">Activación: ¿qué recordamos de ayer?</h2>
+  <div class="split">
+    <div>
+      <p class="lead">En parejas, respondan en <b>1 minuto</b> cada pregunta:</p>
+      <ol class="lista-num">
+        <li class="fragment">¿Cuál es el atajo para <b>bloquear</b> la pantalla?</li>
+        <li class="fragment">¿Cómo se escribe correctamente una <b>placa</b>?</li>
+        <li class="fragment">¿Cuántos dígitos tiene un <b>DNI</b>?</li>
+        <li class="fragment">¿En qué formato envías un registro para que <b>no lo modifiquen</b>?</li>
+      </ol>
+      <div class="respuestas fragment">
+        <span><b>1.</b> ⊞ Win + L</span><span><b>2.</b> ABC-123</span><span><b>3.</b> 8 dígitos</span><span><b>4.</b> PDF</span>
+      </div>
+    </div>
+    <div class="timer-box"><div class="timer" data-min="5"></div><p>Clic para iniciar</p></div>
+  </div>
+</section>
+
+<section>
+  <h2 class="titulo">Para empezar: escribir rápido sin mirar</h2>
+  <div class="video-layout">
+    <div class="video" data-yt="XHZDv5GqyrI"></div>
+    <div class="pregunta-verde fragment fade-left">
+      <p>¿Escriben mirando el teclado?</p>
+      <p>¿Con cuántos dedos escriben hoy?</p>
+    </div>
+  </div>
+  <p class="fuente">Video: “Escribir rápido en teclado sin mirar”, Javier R. Cinacchi (YouTube, 4 min).</p>
+</section>
+
+<!-- ═════════════ SECCIÓN SD 17 ═════════════ -->
+<section class="sin-header seccion" data-background-image="assets/img/manos-teclado.jpg" data-background-opacity="0.25" data-background-color="#0f1a4d">
+  <div class="sec-num">SD 17</div>
+  <div class="caja-azul anim-zoom">
+    <h2>DIGITACIÓN VELOZ</h2>
+    <p>Técnicas de digitación y registro de datos alfanuméricos sensibles (DNI y placas)</p>
+  </div>
+  <p class="sec-sub"><i class="fa-regular fa-clock"></i> 5 horas pedagógicas · Manual, Unidad 2: tema 15 (digitación rápida de datos alfanuméricos)</p>
+</section>
+
+<section data-gif="26a1">
+  <h2 class="titulo">15. ¿Qué es la digitación rápida?</h2>
+  <div class="split img-der">
+    <div>
+      <p class="definicion fragment fade-up">Técnica de <b>entrada de datos a ciegas</b> (sin mirar el teclado) para <b>agilizar el flujo</b> de vehículos y personas en <b>horas pico</b>.</p>
+      <ul class="check">
+        <li class="fragment">Permite <b>registrar información de manera eficiente</b>.</li>
+        <li class="fragment">Los ojos van en el <b>documento</b> y en la <b>pantalla</b>, no en el teclado.</li>
+        <li class="fragment">Menos tiempo por registro = <b>menos cola</b> en la garita.</li>
+      </ul>
+    </div>
+    <figure class="foto fragment fade-left"><img src="assets/img/manos-teclado.jpg" alt="Manos escribiendo en un teclado"><figcaption>Los diez dedos trabajan; los ojos, en el dato</figcaption></figure>
+  </div>
+</section>
+
+<section data-gif="1f697">
+  <h2 class="titulo">Hora pico en la garita <span class="chip verde">Dato extra</span></h2>
+  <div class="cola fragment"><i class="fa-solid fa-truck"></i><i class="fa-solid fa-car-side"></i><i class="fa-solid fa-truck-pickup"></i><i class="fa-solid fa-car-side"></i><i class="fa-solid fa-van-shuttle"></i><i class="fa-solid fa-road-barrier barrera"></i></div>
+  <div class="stats">
+    <div class="stat fragment fade-up" style="background:linear-gradient(135deg,#a4161a,#e63946)"><span class="num" data-count="10" style="color:#fff">0</span><span class="u" style="color:#fff"> min</span><p>20 vehículos × <b>30 s</b> mirando el teclado</p></div>
+    <div class="stat fragment fade-up"><span class="num" data-count="4">0</span><span class="u"> min</span><p>20 vehículos × <b>12 s</b> con digitación a ciegas</p></div>
+  </div>
+  <p class="pie fragment">Son <b>6 minutos menos</b> de cola por cada 20 registros… y un cliente o proveedor menos molesto.</p>
+  <aside class="notes">Pregunte: ¿qué pasa en la puerta del almacén a las 7 a. m. cuando llegan varios proveedores a la vez? La rapidez nunca debe sacrificar la verificación del documento.</aside>
+</section>
+
+<section data-gif="1f9d0">
+  <h2 class="titulo">Datos alfanuméricos comunes</h2>
+  <div class="grid4">
+    <div class="card fragment fade-up"><i class="fa-solid fa-id-card"></i><h4>DNI</h4><p><b>8 dígitos</b>, solo números.</p><small>42817710</small></div>
+    <div class="card verde fragment fade-up"><i class="fa-solid fa-car"></i><h4>Placas</h4><p><b>3 caracteres</b>, guion y <b>3 números</b>.</p><small>ABC-123</small></div>
+    <div class="card fragment fade-up"><i class="fa-solid fa-user"></i><h4>Nombres</h4><p>Nombres y apellidos, con <b>tildes y Ñ</b>.</p><small>María Gómez</small></div>
+    <div class="card verde fragment fade-up"><i class="fa-solid fa-phone"></i><h4>Teléfonos</h4><p>Celular de <b>9 dígitos</b> (empieza con 9).</p><small>987 654 321</small></div>
+  </div>
+  <p class="nota fragment"><i class="fa-solid fa-circle-info"></i> <b>Alfanumérico</b> = letras + números. Una placa mezcla los dos; un DNI es solo numérico.</p>
+</section>
+
+<section data-gif="1f50e">
+  <h2 class="titulo">Conoce el dato antes de escribirlo <span class="chip verde">Dato extra</span></h2>
+  <table class="tabla">
+    <tr><th>Dato</th><th>Dónde se lee</th><th>Cuidado con…</th></tr>
+    <tr class="fragment"><td><i class="fa-solid fa-id-card"></i> DNI</td><td>Número grande del documento (azul o electrónico)</td><td>El dígito que va <b>después del guion</b> es de verificación: registra solo los <b>8</b></td></tr>
+    <tr class="fragment"><td><i class="fa-solid fa-car"></i> Placa</td><td>Delantera y posterior del vehículo; tarjeta de propiedad</td><td>Algunas placas tienen un <b>número en medio</b> (ej. <b>A1B-234</b>): cópiala tal cual</td></tr>
+    <tr class="fragment"><td><i class="fa-solid fa-motorcycle"></i> Motos</td><td>Placa posterior</td><td>Tienen <b>otro formato</b>: anótalo exactamente como aparece</td></tr>
+    <tr class="fragment"><td><i class="fa-solid fa-passport"></i> Extranjeros</td><td>Carné de extranjería o pasaporte</td><td>Pueden tener <b>letras y más dígitos</b>: anota el tipo de documento</td></tr>
+  </table>
+  <aside class="notes">Si la empresa usa formulario con validación, la placa de moto o el carné de extranjería pueden necesitar un campo distinto. Ante la duda, anotar el dato tal como figura y mencionarlo en observaciones.</aside>
+</section>
+
+<section data-gif="1f4aa">
+  <h2 class="titulo">Antes de digitar: la postura correcta</h2>
+  <div class="split img-der">
+    <ul class="iconlist">
+      <li class="fragment"><i class="fa-solid fa-chair"></i><span>Espalda <b>apoyada</b> en el respaldo, hombros relajados.</span></li>
+      <li class="fragment"><i class="fa-solid fa-desktop"></i><span>Pantalla a la <b>altura de los ojos</b>, a un brazo de distancia.</span></li>
+      <li class="fragment"><i class="fa-solid fa-hand"></i><span>Codos a <b>90°</b>; muñecas rectas, sin apoyarlas al teclear.</span></li>
+      <li class="fragment"><i class="fa-solid fa-shoe-prints"></i><span>Pies <b>planos</b> en el piso (o en un reposapiés).</span></li>
+      <li class="fragment"><i class="fa-solid fa-eye"></i><span>Regla <b>20-20-20</b>: cada 20 min, mira algo lejano 20 segundos.</span></li>
+    </ul>
+    <figure class="foto fragment fade-left"><img src="assets/img/escribiendo.jpg" alt="Persona escribiendo en una computadora"><figcaption>La prueba cronometrada también califica la postura</figcaption></figure>
+  </div>
+</section>
+
+<section>
+  <h2 class="titulo">Video: posturas correctas en el trabajo</h2>
+  <div class="video-layout">
+    <div class="video" data-yt="vMZbWeT0igg"></div>
+    <div class="pregunta-verde fragment fade-left">
+      <p>¿Cómo está su silla ahora?</p>
+      <p>¿Qué corregirían en su postura?</p>
+    </div>
+  </div>
+  <p class="fuente">Video: “Posturas correctas en el trabajo”, Howden Perú (YouTube, 1 min).</p>
+</section>
+
+<section data-gif="1f44f">
+  <h2 class="titulo">La fila guía: la “casa” de tus dedos</h2>
+  <div class="manos fragment zoom-in">
+    <div class="mano"><span style="height:70px;background:#e63946">A</span><span style="height:92px;background:#F39200">S</span><span style="height:104px;background:#c9a000">D</span><span style="height:92px;background:#95C11F">F</span></div>
+    <div class="mano"><span style="height:92px;background:#2a9d8f">J</span><span style="height:104px;background:#3b82f6">K</span><span style="height:92px;background:#7b2cbf">L</span><span style="height:70px;background:#d63384">Ñ</span></div>
+  </div>
+  <div class="dos-col">
+    <div class="fragment fade-up"><h4><i class="fa-solid fa-hand-point-left"></i> Mano izquierda</h4><p style="font-size:20px">Meñique en <b>A</b>, anular en <b>S</b>, medio en <b>D</b> e índice en <b>F</b>.</p></div>
+    <div class="fragment fade-up"><h4><i class="fa-solid fa-hand-point-right"></i> Mano derecha</h4><p style="font-size:20px">Índice en <b>J</b>, medio en <b>K</b>, anular en <b>L</b> y meñique en <b>Ñ</b>.</p></div>
+  </div>
+  <p class="nota fragment"><i class="fa-solid fa-fingerprint"></i> Las teclas <b>F</b> y <b>J</b> tienen una <b>rayita en relieve</b>: tócalas sin mirar y sabrás que tus manos están en su sitio. Los <b>pulgares</b> descansan en la barra espaciadora.</p>
+</section>
+
+<section>
+  <h2 class="titulo">Video: la fila guía del teclado</h2>
+  <div class="video-layout">
+    <div class="video" data-yt="yixQYUo_HLg"></div>
+    <div class="pregunta-verde fragment fade-left">
+      <p>¿Encontraron las rayitas de la F y la J?</p>
+      <p>¿Dónde descansan los pulgares?</p>
+    </div>
+  </div>
+  <p class="fuente">Video: “Curso de Mecanografía Básica – Lección 1: La fila guía del teclado”, Da con la Tecla (YouTube, 3 min).</p>
+</section>
+
+<section>
+  <h2 class="titulo">¿Qué dedo pulsa cada tecla? <span class="sub">clic en un dedo</span></h2>
+  <div class="teclado-dedos"></div>
+  <p class="nota" style="margin-top:12px !important"><i class="fa-solid fa-hand-pointer"></i> Cada dedo “sube” y “baja” en <b>diagonal</b> desde su tecla de la fila guía y <b>vuelve a casa</b>. Las teclas con borde blanco son la fila guía.</p>
+  <aside class="notes">Haga clic en “Índice izquierdo”: se iluminan R, T, F, G, V, B, 4 y 5. Pregunte qué dedo escribe la letra C, el número 8 y el guion de la placa (meñique derecho).</aside>
+</section>
+
+<section>
+  <h2 class="titulo">Video: coloca bien los dedos</h2>
+  <div class="video-layout">
+    <div class="video" data-yt="XNaTYG4wxdo"></div>
+    <div class="pregunta-verde fragment fade-left">
+      <p>¿Qué dedo usarían para la tecla Ñ?</p>
+      <p>¿Por qué “volver a casa”?</p>
+    </div>
+  </div>
+  <p class="fuente">Video: “Aprende cómo colocar los dedos correctamente en el teclado para escribir más rápido (mecanografía)”, Iñaki Unanue (YouTube, 7 min).</p>
+</section>
+
+<section data-gif="1f3af">
+  <h2 class="titulo">Calentamiento: solo la fila guía</h2>
+  <p class="lead" style="margin-bottom:6px !important">Un voluntario escribe sin mirar el teclado. ¡Enter para pasar a la siguiente!</p>
+  <div class="digita" data-set="guia" data-min="1"></div>
+</section>
+
+<section data-gif="1f4aa">
+  <h2 class="titulo">El teclado numérico: tu mejor aliado para el DNI</h2>
+  <div class="split" style="grid-template-columns:auto 1fr;gap:44px">
+    <div class="numpad fragment zoom-in">
+      <span class="p"><small>Bloq<br>Num</small></span><span class="m">/</span><span class="a">*</span><span class="me">−</span>
+      <span class="i">7</span><span class="m">8</span><span class="a">9</span><span class="me alto">+</span>
+      <span class="i">4</span><span class="m cinco">5</span><span class="a">6</span>
+      <span class="i">1</span><span class="m">2</span><span class="a">3</span><span class="me alto"><small>Enter</small></span>
+      <span class="p doble">0</span><span class="a">.</span>
+    </div>
+    <ul class="iconlist">
+      <li class="fragment"><i class="fa-solid fa-hand" style="color:#95C11F"></i><span><b>Índice</b> en el <b>4</b> (columna 7-4-1).</span></li>
+      <li class="fragment"><i class="fa-solid fa-hand" style="color:#3b82f6"></i><span><b>Medio</b> en el <b>5</b>: tiene <b>relieve</b>, como la F y la J.</span></li>
+      <li class="fragment"><i class="fa-solid fa-hand" style="color:#7b2cbf"></i><span><b>Anular</b> en el <b>6</b> (columna 9-6-3).</span></li>
+      <li class="fragment"><i class="fa-solid fa-hand" style="color:#d63384"></i><span><b>Meñique</b> en <b>Enter</b> y <b>+</b>; <b>pulgar</b> en el <b>0</b>.</span></li>
+      <li class="fragment"><i class="fa-solid fa-lightbulb" style="color:#F39200"></i><span>¿No responde? Activa <b>Bloq Num</b>. En laptop sin teclado numérico, usa la <b>fila de números</b> de arriba.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section data-gif="1f9e0">
+  <h2 class="titulo">Técnica: leer en bloques</h2>
+  <p class="lead">Nadie memoriza 8 cifras de golpe. Divide el dato en <b>bloques</b> y dilo mentalmente:</p>
+  <div class="bloques-fila fragment"><b><i class="fa-solid fa-id-card"></i> DNI</b><div class="bloques" style="justify-content:flex-start;margin:6px 0"><span>428</span><span>177</span><span>10</span></div></div>
+  <div class="bloques-fila fragment"><b><i class="fa-solid fa-car"></i> Placa</b><div class="bloques" style="justify-content:flex-start;margin:6px 0"><span>ABC</span><span>-</span><span>123</span></div></div>
+  <div class="bloques-fila fragment"><b><i class="fa-solid fa-phone"></i> Celular</b><div class="bloques" style="justify-content:flex-start;margin:6px 0"><span>987</span><span>654</span><span>321</span></div></div>
+  <p class="nota fragment"><i class="fa-solid fa-repeat"></i> Método <b>Leer → Digitar → Verificar</b>: lee un bloque, escríbelo sin mirar el teclado y, al final, <b>compara</b> pantalla y documento antes de presionar Enter.</p>
+</section>
+
+<section data-gif="2728">
+  <h2 class="titulo">Mayúsculas, guion, tildes y Ñ</h2>
+  <div class="atajos">
+    <div class="atajo clave fragment fade-up"><div class="teclas"><kbd>Bloq Mayús</kbd></div><b>Placas en mayúscula</b><span>Actívalo antes de una serie de placas y desactívalo después</span></div>
+    <div class="atajo fragment fade-up"><div class="teclas"><kbd>⇧ Mayús</kbd>+<kbd>letra</kbd></div><b>Una mayúscula</b><span>La inicial de un nombre: <b>M</b>aría</span></div>
+    <div class="atajo fragment fade-up"><div class="teclas"><kbd>-</kbd></div><b>Guion de la placa</b><span>Al lado del Mayús derecho; o el <b>−</b> del teclado numérico</span></div>
+    <div class="atajo fragment fade-up"><div class="teclas"><kbd>´</kbd>, luego <kbd>e</kbd></div><b>Tilde: é</b><span>Primero el acento y después la vocal: Pérez, Ríos</span></div>
+    <div class="atajo fragment fade-up"><div class="teclas"><kbd>Ñ</kbd></div><b>La eñe</b><span>Meñique derecho, en la fila guía: Muñoz, Núñez</span></div>
+    <div class="atajo fragment fade-up"><div class="teclas"><kbd>Tab ⇥</kbd></div><b>Siguiente casilla</b><span>En tablas y formularios, sin usar el mouse</span></div>
+    <div class="atajo fragment fade-up"><div class="teclas"><kbd>⌫</kbd></div><b>Corregir</b><span>Retroceso borra a la izquierda del cursor</span></div>
+    <div class="atajo fragment fade-up"><div class="teclas"><kbd>Enter ↵</kbd></div><b>Confirmar</b><span>Solo después de verificar el dato</span></div>
+  </div>
+</section>
+
+<section data-gif="1f648">
+  <h2 class="titulo">Los caracteres que más se confunden</h2>
+  <div class="confusiones">
+    <div class="fragment fade-up"><b>O 0</b><span>letra O / cero</span></div>
+    <div class="fragment fade-up"><b>I 1</b><span>letra I / uno</span></div>
+    <div class="fragment fade-up"><b>B 8</b><span>letra B / ocho</span></div>
+    <div class="fragment fade-up"><b>S 5</b><span>letra S / cinco</span></div>
+    <div class="fragment fade-up"><b>Z 2</b><span>letra Z / dos</span></div>
+  </div>
+  <div class="dos-col" style="margin-top:22px">
+    <div class="no fragment fade-right"><h4><i class="fa-solid fa-shuffle"></i> Transposición</h4><ul><li>Real: 428<b>17</b>710 → escrito: 428<b>71</b>710</li><li>¡Es el error más común y otra persona distinta!</li></ul></div>
+    <div class="no fragment fade-left"><h4><i class="fa-solid fa-eraser"></i> Omisión o repetición</h4><ul><li>4281771 (faltó un dígito)</li><li>XYZ-7899 (sobra un dígito)</li></ul></div>
+  </div>
+</section>
+
+<section data-gif="1f914">
+  <h2 class="titulo">Reto: ¿está bien digitado? <span class="sub">clic para voltear</span></h2>
+  <p class="lead" style="margin-bottom:10px !important">El documento dice lo de arriba; el agente escribió lo de abajo.</p>
+  <div class="clasifica" style="grid-template-columns:repeat(4,1fr)">
+    <div class="tarjeta-volteo"><div class="cara">DNI 45678901<br><code>45678901</code></div><div class="dorso" style="background:var(--verde2)">CORRECTO</div></div>
+    <div class="tarjeta-volteo"><div class="cara">DNI 78901234<br><code>78910234</code></div><div class="dorso amen" style="font-size:20px">ERROR: transposición</div></div>
+    <div class="tarjeta-volteo"><div class="cara">Placa GHI-012<br><code>GHI-O12</code></div><div class="dorso amen" style="font-size:20px">ERROR: letra O en vez de cero</div></div>
+    <div class="tarjeta-volteo"><div class="cara">Placa DEF-456<br><code>DEF-456</code></div><div class="dorso" style="background:var(--verde2)">CORRECTO</div></div>
+    <div class="tarjeta-volteo"><div class="cara">Ana Torres<br><code>Ana Torrez</code></div><div class="dorso amen" style="font-size:20px">ERROR: Torres con S</div></div>
+    <div class="tarjeta-volteo"><div class="cara">DNI 42817710<br><code>4281770</code></div><div class="dorso amen" style="font-size:20px">ERROR: faltó un dígito</div></div>
+    <div class="tarjeta-volteo"><div class="cara">Carlos Ríos<br><code>Carlos Ríos</code></div><div class="dorso" style="background:var(--verde2)">CORRECTO</div></div>
+    <div class="tarjeta-volteo"><div class="cara">Placa XYZ-789<br><code>xyz789</code></div><div class="dorso amen" style="font-size:20px">ERROR: minúsculas y sin guion</div></div>
+  </div>
+</section>
+
+<section data-gif="1f4bb">
+  <h2 class="titulo">Práctica del manual: “Digitación Rápida”</h2>
+  <p class="lead" style="margin-bottom:6px !important">Los DNI, placas y nombres del manual, en orden. Turnos de 2 min por alumno:</p>
+  <div class="digita" data-set="manual" data-min="2"></div>
+  <aside class="notes">El manual pide practicar con: DNI 42817710, 45678901, 78901234; placas ABC-123, XYZ-789, DEF-456, GHI-012; nombres Juan Pérez, María Gómez, Carlos Ríos, Ana Torres. Los nombres llevan tilde: es la parte que más se equivoca.</aside>
+</section>
+
+<section data-gif="1f913">
+  <h2 class="titulo">Práctica: solo DNI con el teclado numérico</h2>
+  <p class="lead" style="margin-bottom:6px !important">DNI generados al azar. Mano derecha en el teclado numérico, el medio sobre el <b>5</b>:</p>
+  <div class="digita" data-set="dni" data-min="1"></div>
+</section>
+
+<section data-gif="1f697">
+  <h2 class="titulo">Práctica: solo placas</h2>
+  <p class="lead" style="margin-bottom:6px !important">Activa <kbd>Bloq Mayús</kbd> y no olvides el <b>guion</b>:</p>
+  <div class="digita" data-set="placa" data-min="1"></div>
+</section>
+
+<section data-gif="1f4af">
+  <h2 class="titulo">¿Cuánto es “menos del 1 % de error”?</h2>
+  <p class="lead">El manual pide <b>20 registros</b> con un margen de error <b>menor al 1 %</b>. Hagamos la cuenta:</p>
+  <div class="calc">
+    <div class="fragment fade-up"><b>20</b><span>registros</span></div><i class="fa-solid fa-xmark fragment"></i>
+    <div class="fragment fade-up"><b>1 %</b><span>de error permitido</span></div><i class="fa-solid fa-equals fragment"></i>
+    <div class="fragment fade-up" style="background:#fde7e9"><b style="color:var(--rojo)">0,2</b><span>registros con error</span></div>
+  </div>
+  <p class="pie fragment">Menos de 0,2 errores = <b>cero errores</b>. En seguridad, un dato equivocado vale lo mismo que un dato que no existe.</p>
+  <p class="nota fragment"><i class="fa-solid fa-scale-balanced"></i> Primero <b>precisión</b>, después <b>velocidad</b>: la velocidad llega sola con la práctica; los errores, si se vuelven costumbre, se quedan.</p>
+</section>
+
+<section data-gif="1f92b">
+  <h2 class="titulo">El DNI es un dato personal <span class="chip verde">Dato extra</span></h2>
+  <div class="split img-der">
+    <div>
+      <p class="lead fragment fade-up">La <b>Ley N.° 29733</b>, de Protección de Datos Personales, protege los datos que identifican a una persona: nombre, DNI, teléfono, placa, imagen…</p>
+      <ul class="check">
+        <li class="fragment">Registra <b>solo lo que pide el formato</b>: ni más, ni menos.</li>
+        <li class="fragment">No fotografíes DNI con tu celular personal.</li>
+        <li class="fragment">No dictes ni muestres los registros a terceros.</li>
+        <li class="fragment">Por eso hoy aprenderemos a <b>proteger el archivo con contraseña</b>.</li>
+      </ul>
+    </div>
+    <figure class="foto fragment fade-left"><img src="assets/img/candado.jpg" alt="Candado"><figcaption>Datos sensibles: se registran y se protegen</figcaption></figure>
+  </div>
+</section>
+
+<section data-gif="1f31f">
+  <h2 class="titulo">Para seguir practicando en casa <span class="chip verde">Dato extra</span></h2>
+  <div class="grid3">
+    <div class="card fragment fade-up"><div class="ico-c azul"><i class="fa-solid fa-globe"></i></div><h3>Webs gratis</h3><p>Busca “<b>curso de mecanografía gratis</b>”: hay lecciones por fila, en español y sin instalar nada.</p></div>
+    <div class="card fragment fade-up"><div class="ico-c verde"><i class="fa-solid fa-calendar-check"></i></div><h3>15 min diarios</h3><p>Mejor <b>poco todos los días</b> que dos horas un solo día. En 3 o 4 semanas se nota.</p></div>
+    <div class="card fragment fade-up"><div class="ico-c naranja"><i class="fa-solid fa-mobile-screen"></i></div><h3>En el celular</h3><p>Practica dictándote placas de la calle y escribiéndolas en una nota, <b>verificando</b> cada una.</p></div>
+  </div>
+  <p class="nota fragment"><i class="fa-solid fa-graduation-cap"></i> Un buen digitador escribe <b>40 palabras por minuto</b> o más; al empezar es normal estar entre 15 y 25.</p>
+</section>
+
+<section data-gif="1f525">
+  <h2 class="titulo">Simulacro: hora pico en la garita</h2>
+  <p class="lead" style="margin-bottom:6px !important">Igual que en la prueba: DNI, placas y nombres mezclados durante <b>5 minutos</b>.</p>
+  <div class="digita" data-set="mixto" data-min="5" data-meta="25"></div>
+  <aside class="notes">Simulacro de la evaluación. La prueba real se hace en Word o Excel con 40 tarjetas impresas: este simulador sirve para que vean el ritmo necesario (25 códigos en 5 minutos = 5 por minuto, con cero errores).</aside>
+</section>
+
+<!-- EVALUACIÓN SD17 -->
+<section class="sin-header evaluacion" data-background-color="#0f1a4d" data-gif="2705">
+  <div class="eval-top">
+    <div class="eval-badge"><i class="fa-solid fa-stopwatch"></i> MOMENTO DE EVALUACIÓN</div>
+    <div class="eval-sd">SD 17</div>
+  </div>
+  <h2>Prueba cronometrada de digitación alfanumérica</h2>
+  <div class="eval-meta">
+    <span><i class="fa-solid fa-gauge-high"></i> Prueba de desempeño cronometrada</span>
+    <span><i class="fa-solid fa-user-tie"></i> Heteroevaluación (docente)</span>
+    <span><i class="fa-solid fa-stopwatch"></i> 5 minutos exactos · 40 tarjetas</span>
+    <span><i class="fa-solid fa-star"></i> Nota 0 a 20</span>
+  </div>
+  <div class="escala"><span><b>Situación:</b> garita en hora pico · de las tarjetas a una tabla en Word o Excel</span><span><b>Aprueba:</b> 25 códigos con 0 errores en 5 min</span></div>
+  <div class="conductas">
+    <div class="fragment"><i class="fa-solid fa-list-ol"></i> Total de códigos transcritos en 5 min</div>
+    <div class="fragment"><i class="fa-solid fa-triangle-exclamation"></i> Total de errores tipográficos (DNI o placas)</div>
+    <div class="fragment"><i class="fa-solid fa-gauge"></i> Velocidad promedio (códigos por minuto)</div>
+    <div class="fragment"><i class="fa-solid fa-chair"></i> ¿Mantuvo postura ergonómica? (Sí / No)</div>
+  </div>
+  <p class="eval-ref">Instrumento: “SD 9 · Prueba Cronometrada de Digitación Alfanumérica” del documento de Instrumentos de Evaluación.</p>
+</section>
+
+<!-- PAUSA -->
+<section class="sin-header pausa" data-background-gradient="linear-gradient(135deg,#95C11F,#5c8a12)" data-gif="1f483">
+  <i class="fa-solid fa-mug-hot humo"></i>
+  <h2>Pausa activa</h2>
+  <p>Abre y cierra las manos 10 veces, gira las muñecas y mira por la ventana 20 segundos.</p>
+  <div class="timer grande" data-min="15"></div>
+</section>
+
+<!-- ═════════════ SECCIÓN SD 18 ═════════════ -->
+<section class="sin-header seccion" data-background-image="assets/img/monitoreo.jpg" data-background-opacity="0.25" data-background-color="#0f1a4d">
+  <div class="sec-num">SD 18</div>
+  <div class="caja-azul anim-zoom">
+    <h2>BITÁCORAS Y CIBERSEGURIDAD</h2>
+    <p>Gestión de bitácoras digitales y principios fundamentales de ciberseguridad</p>
+  </div>
+  <p class="sec-sub"><i class="fa-regular fa-clock"></i> 5 horas pedagógicas · Manual: ciberseguridad básica (tema 15) y bitácoras digitales (punto 6)</p>
+</section>
+
+<section>
+  <h2 class="titulo">Video: ¿qué es la ciberseguridad?</h2>
+  <div class="video-layout">
+    <div class="video" data-yt="evugP_criNQ"></div>
+    <div class="pregunta-verde fragment fade-left">
+      <p>¿Qué información de la tienda podrían querer robar?</p>
+      <p>¿Alguien les ha intentado estafar por internet?</p>
+    </div>
+  </div>
+  <p class="fuente">Video: “Qué es la ciberseguridad en 5 minutos”, Cibertips (YouTube, 5 min).</p>
+</section>
+
+<section data-gif="1f512">
+  <h2 class="titulo">Ciberseguridad básica</h2>
+  <p class="definicion fragment fade-up">La ciberseguridad <b>protege la información y los sistemas</b> de ataques digitales.</p>
+  <p class="lead fragment">En el puesto, el agente maneja información valiosa:</p>
+  <div class="garita-eq">
+    <div class="fragment fade-up"><i class="fa-solid fa-id-card"></i><div><b>Registros</b>DNI, nombres y placas de visitas y proveedores.</div></div>
+    <div class="fragment fade-up"><i class="fa-solid fa-video"></i><div><b>Cámaras</b>Imágenes y ubicación de puntos ciegos.</div></div>
+    <div class="fragment fade-up"><i class="fa-solid fa-clock"></i><div><b>Horarios</b>Rondas, cambios de turno y apertura.</div></div>
+    <div class="fragment fade-up"><i class="fa-solid fa-truck"></i><div><b>Mercadería</b>Llegadas de camiones y traslado de valores.</div></div>
+    <div class="fragment fade-up"><i class="fa-solid fa-key"></i><div><b>Accesos</b>Claves, llaves y códigos de alarma.</div></div>
+    <div class="fragment fade-up"><i class="fa-solid fa-envelope"></i><div><b>Correo</b>Alertas e informes al supervisor.</div></div>
+  </div>
+  <p class="nota fragment"><i class="fa-solid fa-triangle-exclamation"></i> Un delincuente que conoce tus horarios de ronda <b>no necesita forzar la puerta</b>.</p>
+</section>
+
+<section data-gif="1fae1">
+  <h2 class="titulo">Las 3 reglas de oro en el puesto de control</h2>
+  <div class="grid3">
+    <div class="card fragment fade-up"><div class="ico-c azul"><i class="fa-solid fa-user-shield"></i></div><h3>Credencial única</h3><p>Cada agente usa <b>su propio usuario y contraseña</b>. Nunca prestes la tuya ni uses la de otro.</p></div>
+    <div class="card fragment fade-up"><div class="ico-c verde"><i class="fa-solid fa-lock"></i></div><h3><kbd>⊞ Win</kbd>+<kbd>L</kbd></h3><p><b>Bloquea la pantalla</b> cada vez que te levantes del puesto, aunque sea un minuto.</p></div>
+    <div class="card fragment fade-up"><div class="ico-c naranja"><i class="fa-brands fa-usb"></i></div><h3>Sin USB extraños</h3><p><b>No conectes</b> memorias USB no autorizadas, ni siquiera si te lo pide alguien “de la empresa”.</p></div>
+  </div>
+  <p class="pie fragment">Manual: “manejo de credenciales únicas, bloqueo de pantalla al levantarse del puesto de control (Windows + L) y no uso de dispositivos USB no autorizados”.</p>
+</section>
+
+<section>
+  <h2 class="titulo">Bloquear la pantalla al levantarte</h2>
+  <div class="sim-layout">
+    <div class="sim" data-tpl="win">
+      <div class="ventana-word" style="left:120px;top:40px;right:40px;bottom:70px"><div class="vw-tit"><i class="fa-solid fa-file-word"></i> Bitacora_Garita_2026-12-01.docx - Word</div><div class="vw-hoja"></div></div>
+      <div class="teclas-flot s-o"><kbd>⊞ Win</kbd> + <kbd>L</kbd></div>
+      <div class="w-bloqueo s-o"><div class="hora">10:42</div><small>martes, 1 de diciembre</small><i class="fa-solid fa-lock"></i></div>
+    </div>
+    <div class="lado">
+      <ol class="pasos-sim">
+        <li class="fragment paso" data-ir=".vw-tit">Estás llenando la <b>bitácora</b> y te llaman a la puerta.</li>
+        <li class="fragment paso" data-ver=".teclas-flot">Antes de levantarte: <kbd>⊞ Win</kbd>+<kbd>L</kbd>.</li>
+        <li class="fragment paso" data-ver=".w-bloqueo" data-ocultar=".teclas-flot">La pantalla queda <b>bloqueada</b>: nadie puede ver ni cambiar tus registros.</li>
+        <li class="fragment paso" data-ocultar=".w-bloqueo">Al volver, ingresa tu <b>contraseña</b> y todo sigue igual: no se pierde nada.</li>
+      </ol>
+      <p class="nota fragment"><i class="fa-solid fa-clipboard-check"></i> La lista de cotejo verifica que bloquees la sesión <b>al dejar el asiento</b>.</p>
+    </div>
+  </div>
+</section>
+
+<section data-gif="1f914">
+  <h2 class="titulo">¿Por qué no compartir el usuario?</h2>
+  <div class="versus">
+    <div class="vs-col fragment fade-right" style="background:#fde7e9"><i class="fa-solid fa-users" style="color:var(--rojo)"></i><h3>Usuario compartido</h3><p>Alguien borra un registro… <b>¿quién fue?</b></p><p>Todos son sospechosos y <b>nadie responde</b>.</p></div>
+    <div class="vs-mid fragment zoom-in">VS</div>
+    <div class="vs-col verde fragment fade-left"><i class="fa-solid fa-user-check"></i><h3>Usuario propio</h3><p>El sistema guarda <b>quién</b>, <b>qué</b> y <b>a qué hora</b>.</p><p>Tu trabajo queda <b>registrado a tu nombre</b> y te protege.</p></div>
+  </div>
+  <p class="pie fragment">A esto se le llama <b>trazabilidad</b>: poder seguir el rastro de cada acción.</p>
+</section>
+
+<section data-gif="1f4a1">
+  <h2 class="titulo">Reglas básicas de ciberseguridad (manual)</h2>
+  <div class="timeline" style="grid-template-columns:1fr 1fr">
+    <div class="tl fragment fade-up"><span>1</span>Crear <b>contraseñas seguras</b>: mínimo 8 caracteres, con números y símbolos.</div>
+    <div class="tl fragment fade-up"><span>2</span><b>No compartir</b> contraseñas con nadie.</div>
+    <div class="tl fragment fade-up"><span>3</span><b>No abrir</b> correos sospechosos.</div>
+    <div class="tl fragment fade-up"><span>4</span>Mantener <b>actualizado el antivirus</b>.</div>
+    <div class="tl fragment fade-up" style="grid-column:span 2"><span>5</span><b>No usar redes Wi-Fi públicas</b> para información confidencial.</div>
+  </div>
+  <p class="nota fragment"><i class="fa-solid fa-pen"></i> Esta lista responde la <b>pregunta 4</b> de la autoevaluación del manual.</p>
+</section>
+
+<section data-gif="1f512">
+  <h2 class="titulo">Prueba tu contraseña <span class="sub">escribe ejemplos, no tu clave real</span></h2>
+  <div class="split" style="grid-template-columns:1.25fr .75fr">
+    <div class="fuerza"></div>
+    <div>
+      <p class="lead">Prueben en orden:</p>
+      <ol class="lista-num" style="font-size:22px">
+        <li><code>123456</code></li>
+        <li><code>agente2026</code></li>
+        <li><code>Agente2026</code></li>
+        <li><code>Agente#2026</code></li>
+        <li><code>MiGarita#Abre7am!</code></li>
+      </ol>
+      <p class="nota"><i class="fa-solid fa-user-secret"></i> Nunca escribas tu contraseña real en una página que no sea la oficial.</p>
+    </div>
+  </div>
+</section>
+
+<section data-gif="1f9e0">
+  <h2 class="titulo">Truco: la frase de contraseña <span class="chip verde">Dato extra</span></h2>
+  <p class="lead">Una frase larga es <b>más fuerte</b> y <b>más fácil de recordar</b> que una palabra rara:</p>
+  <div class="frase-pass">
+    <span class="fragment fade-up">Mi perro</span><i class="fa-solid fa-plus fragment"></i><span class="fragment fade-up">come</span><i class="fa-solid fa-plus fragment"></i><span class="fragment fade-up">3 panes</span><i class="fa-solid fa-plus fragment"></i><span class="fragment fade-up">#</span>
+  </div>
+  <div class="frase-pass fragment zoom-in"><i class="fa-solid fa-arrow-down"></i><span class="res">MiPerroCome3Panes#</span></div>
+  <div class="dos-col fragment">
+    <div class="no"><h4><i class="fa-solid fa-xmark"></i> Evita</h4><ul><li>Tu nombre, DNI, cumpleaños o el de tu pareja</li><li>123456, qwerty, “contraseña”</li><li>La misma clave para todo</li></ul></div>
+    <div class="si"><h4><i class="fa-solid fa-check"></i> Haz</h4><ul><li>12 caracteres o más</li><li>Una clave distinta para el trabajo</li><li>Cámbiala si sospechas que alguien la vio</li></ul></div>
+  </div>
+</section>
+
+<section>
+  <h2 class="titulo">Video: contraseñas seguras y fáciles de recordar</h2>
+  <div class="video-layout">
+    <div class="video" data-yt="GaZxT9P2tX0"></div>
+    <div class="pregunta-verde fragment fade-left">
+      <p>¿Qué truco les pareció más útil?</p>
+      <p>¿Dónde NO deben anotar su clave?</p>
+    </div>
+  </div>
+  <p class="fuente">Video: “Cómo crear contraseñas seguras y fáciles de recordar”, Rafa Arjonilla (YouTube, 4 min).</p>
+</section>
+
+<section data-gif="1f3a3">
+  <h2 class="titulo">Correos sospechosos: el “phishing”</h2>
+  <div class="split img-der">
+    <div>
+      <p class="definicion fragment fade-up"><b>Phishing</b> (se lee “fishing”, pescar): mensajes falsos que se hacen pasar por el banco, la empresa o una entidad para <b>robar tus claves o datos</b>.</p>
+      <ul class="check">
+        <li class="fragment">Llega por <b>correo</b>, <b>WhatsApp</b> o <b>SMS</b>.</li>
+        <li class="fragment">Te apura: “<b>tu cuenta será bloqueada hoy</b>”.</li>
+        <li class="fragment">Te pide hacer clic en un <b>enlace</b> o descargar un <b>archivo</b>.</li>
+      </ul>
+    </div>
+    <figure class="foto fragment fade-left"><img src="assets/img/phishing.jpg" alt="Correo de phishing"><figcaption>Un correo falso real que intentaba robar datos</figcaption></figure>
+  </div>
+</section>
+
+<section data-gif="1f440">
+  <h2 class="titulo">Encuentra las señales de alerta</h2>
+  <div class="split" style="grid-template-columns:1.2fr .8fr">
+    <div class="correo-falso">
+      <div class="cf-top">
+        <span>De: <b class="s1">Soporte TI &lt;soporte@tiendas-retall-peru.com&gt;</b></span>
+        <span>Para: agente01@tienda.com.pe</span>
+        <span>Asunto: <b class="s2">¡¡URGENTE!! Su cuenta sera bloqueada en 2 horas</b></span>
+      </div>
+      <div class="cf-body">
+        <p class="s3">Estimado usuario:</p>
+        <p>Detectamos actividad inusual. Para evitar el bloqueo, <b class="s4">confirme su usuario y contraseña</b> en el siguiente enlace:</p>
+        <span class="cf-btn s5">VERIFICAR CUENTA AHORA</span>
+        <p style="font-size:14px;color:#777;margin-top:10px">Adjunto: <span class="s6">Instrucciones.exe</span></p>
+      </div>
+    </div>
+    <ol class="lista-num" style="font-size:20px">
+      <li class="fragment" data-fragment-index="1" data-marca=".s1">Dominio raro: <b>retall</b> en vez de retail</li>
+      <li class="fragment" data-fragment-index="2" data-marca=".s2"><b>Urgencia</b> y mayúsculas para asustarte</li>
+      <li class="fragment" data-fragment-index="3" data-marca=".s3">Saludo genérico: “Estimado usuario”</li>
+      <li class="fragment" data-fragment-index="4" data-marca=".s4">Pide tu <b>contraseña</b> (soporte real nunca la pide)</li>
+      <li class="fragment" data-fragment-index="5" data-marca=".s5">Botón con enlace desconocido</li>
+      <li class="fragment" data-fragment-index="6" data-marca=".s6">Archivo <b>.exe</b>: un programa, posible virus</li>
+    </ol>
+  </div>
+  <aside class="notes">Pida a los alumnos que encuentren las señales antes de mostrarlas. Qué hacer: no hacer clic, no responder y reenviar o informar al supervisor o al área de sistemas.</aside>
+</section>
+
+<section>
+  <h2 class="titulo">Video: ¿qué es el phishing? (en 1 minuto)</h2>
+  <div class="video-layout">
+    <div class="video" data-yt="Kzwa5e3hk5M"></div>
+    <div class="pregunta-verde fragment fade-left">
+      <p>¿Qué harían si ya hicieron clic?</p>
+      <p>¿A quién avisarían en la tienda?</p>
+    </div>
+  </div>
+  <p class="fuente">Video: “¿Qué es el phishing? en 1 minuto”, Fundación Cibervoluntarios (YouTube, 1 min).</p>
+</section>
+
+<section class="caso" data-gif="1f914">
+  <span class="caso-num">Caso 1</span>
+  <h2 class="titulo">¿Qué haces?</h2>
+  <p class="situacion">Suena el teléfono de la garita: <i>“Hola, soy Kevin de soporte técnico de la central. Estamos actualizando el sistema; dame tu usuario y contraseña para no perder tus registros”.</i></p>
+  <div class="opciones">
+    <button class="op">Se los doy: es de la empresa y lo pide rápido.</button>
+    <button class="op ok">No los doy. Pido su nombre y área, cuelgo y aviso a mi supervisor por el canal oficial.</button>
+    <button class="op">Le doy solo el usuario; la contraseña no.</button>
+  </div>
+  <aside class="notes">Esto es ingeniería social: engañar por teléfono o en persona. Soporte técnico real nunca pide la contraseña.</aside>
+</section>
+
+<section class="caso" data-gif="1f62c">
+  <span class="caso-num">Caso 2</span>
+  <h2 class="titulo">¿Qué haces?</h2>
+  <p class="situacion">En el estacionamiento encuentras una memoria USB con una etiqueta que dice <b>“PLANILLA SUELDOS 2026”</b>. Tu compañero te dice: <i>“Conéctala en la PC de la garita para ver de quién es”.</i></p>
+  <div class="opciones">
+    <button class="op">La conecto, solo para ver el dueño.</button>
+    <button class="op">La conecto en mi celular, así no afecto la PC.</button>
+    <button class="op ok">No la conecto. La entrego al supervisor y lo registro en la bitácora como objeto encontrado.</button>
+  </div>
+  <aside class="notes">Dejar memorias “olvidadas” con nombres llamativos es una técnica real de ataque (se llama “cebo”): al conectarlas instalan programas espía.</aside>
+</section>
+
+<section data-gif="1f6a8">
+  <h2 class="titulo">USB, antivirus y Wi-Fi</h2>
+  <div class="grid3">
+    <div class="card rojo fragment fade-up"><i class="fa-brands fa-usb"></i><h4>Memorias USB</h4><p>Solo las <b>autorizadas</b>. Una USB desconocida puede <b>instalar un virus</b> o <b>llevarse los registros</b>.</p></div>
+    <div class="card fragment fade-up"><i class="fa-solid fa-shield-virus"></i><h4>Antivirus</h4><p>Si ves un aviso de antivirus <b>desactivado o vencido</b>, repórtalo. No cierres el aviso y sigas.</p></div>
+    <div class="card rojo fragment fade-up"><i class="fa-solid fa-wifi"></i><h4>Wi-Fi público</h4><p>En el Wi-Fi del centro comercial o de la calle, <b>no envíes</b> informes ni entres al correo de la empresa.</p></div>
+  </div>
+  <div class="dos-col fragment" style="margin-top:22px">
+    <div class="si"><h4><i class="fa-solid fa-check"></i> Si algo extraño pasa en la PC</h4><ul><li>No apagues ni borres nada</li><li>Anota la hora y lo que viste</li><li>Avisa al supervisor o a sistemas</li></ul></div>
+    <div class="no"><h4><i class="fa-solid fa-xmark"></i> Nunca</h4><ul><li>Instalar programas por tu cuenta</li><li>Desactivar el antivirus “porque es lento”</li><li>Conectar el celular para cargarlo en la PC</li></ul></div>
+  </div>
+</section>
+
+<!-- ── Bitácora digital ── -->
+<section class="sin-header seccion mini-sec" data-background-color="#28367F" data-gif="270f_fe0f">
+  <div class="caja-azul anim-zoom"><h2><i class="fa-solid fa-book-open"></i> BITÁCORAS DIGITALES</h2><p>El registro cronológico del servicio, en la computadora</p></div>
+  <p class="sec-sub">Del cuaderno de ocurrencias al registro electrónico.</p>
+</section>
+
+<section data-gif="1f4a1">
+  <h2 class="titulo">6.1 ¿Qué es una bitácora digital?</h2>
+  <p class="definicion fragment fade-up">Es un <b>registro electrónico</b> que permite documentar <b>cronológicamente</b> las actividades, novedades, incidencias y acontecimientos del servicio de seguridad.</p>
+  <div class="versus" style="margin-top:6px">
+    <div class="vs-col fragment fade-right" style="min-height:220px;padding:22px"><i class="fa-solid fa-book"></i><h3>Bitácora física</h3><p>Cuaderno o <b>libro de ocurrencias</b>, escrito a mano.</p></div>
+    <div class="vs-mid fragment zoom-in">→</div>
+    <div class="vs-col verde fragment fade-left" style="min-height:220px;padding:22px"><i class="fa-solid fa-tablet-screen-button"></i><h3>Bitácora digital</h3><p>Computadoras, tabletas, teléfonos institucionales o <b>sistemas autorizados</b>.</p></div>
+  </div>
+  <p class="pie fragment">En retail, guarda el <b>historial</b> de lo ocurrido en todos los turnos de vigilancia.</p>
+</section>
+
+<section data-gif="1f9d0">
+  <h2 class="titulo">6.2 ¿Para qué sirve?</h2>
+  <div class="deber-grid" style="grid-template-columns:repeat(4,1fr)">
+    <div class="fragment fade-up"><i class="fa-solid fa-bell"></i><b>Registrar</b><span>las novedades del servicio</span></div>
+    <div class="fragment fade-up"><i class="fa-solid fa-clock-rotate-left"></i><b>Documentar</b><span>lo ocurrido en cada turno</span></div>
+    <div class="fragment fade-up"><i class="fa-solid fa-people-arrows"></i><b>Relevo</b><span>facilitar el cambio de turno</span></div>
+    <div class="fragment fade-up"><i class="fa-solid fa-folder-open"></i><b>Historial</b><span>de incidencias</span></div>
+    <div class="fragment fade-up"><i class="fa-solid fa-repeat"></i><b>Patrones</b><span>identificar lo que se repite</span></div>
+    <div class="fragment fade-up"><i class="fa-solid fa-user-tie"></i><b>Supervisión</b><span>de las actividades</span></div>
+    <div class="fragment fade-up"><i class="fa-solid fa-magnifying-glass"></i><b>Consultar</b><span>información anterior</span></div>
+    <div class="fragment fade-up"><i class="fa-solid fa-handshake"></i><b>Coordinar</b><span>entre responsables</span></div>
+  </div>
+  <p class="nota fragment"><i class="fa-solid fa-lightbulb"></i> Ejemplo de <b>patrón</b>: si la bitácora muestra que la puerta del almacén queda abierta cada viernes a las 18:00, el supervisor puede corregirlo.</p>
+</section>
+
+<section data-gif="1f50e">
+  <h2 class="titulo">6.3 Información que debe contener</h2>
+  <div class="campos">
+    <div class="fragment fade-up"><i class="fa-regular fa-calendar"></i><b>Fecha</b><span>Día en que ocurre la novedad</span></div>
+    <div class="fragment fade-up"><i class="fa-regular fa-clock"></i><b>Hora</b><span>Momento del acontecimiento</span></div>
+    <div class="fragment fade-up"><i class="fa-solid fa-sun"></i><b>Turno</b><span>Mañana, tarde o noche</span></div>
+    <div class="fragment fade-up"><i class="fa-solid fa-user-shield"></i><b>Agente</b><span>Quién hace el registro</span></div>
+    <div class="fragment fade-up"><i class="fa-solid fa-location-dot"></i><b>Área</b><span>Dónde ocurre</span></div>
+    <div class="fragment fade-up"><i class="fa-solid fa-tag"></i><b>Tipo</b><span>Ronda, ingreso, incidencia, alerta o emergencia</span></div>
+    <div class="fragment fade-up"><i class="fa-solid fa-align-left"></i><b>Descripción</b><span>Detalle objetivo de lo sucedido</span></div>
+    <div class="fragment fade-up"><i class="fa-solid fa-person-running"></i><b>Acción</b><span>Medidas adoptadas o comunicación</span></div>
+    <div class="fragment fade-up"><i class="fa-solid fa-traffic-light"></i><b>Estado</b><span>Pendiente, atendido, derivado o cerrado</span></div>
+    <div class="fragment fade-up"><i class="fa-solid fa-comment-dots"></i><b>Observaciones</b><span>Información complementaria</span></div>
+  </div>
+</section>
+
+<section data-gif="1f4bb">
+  <h2 class="titulo">6.4 Tipos de registros</h2>
+  <div class="deber-grid">
+    <div class="fragment fade-up"><i class="fa-solid fa-person-walking"></i><b>A. Rondas</b><span>Recorridos realizados y condiciones de cada área.</span></div>
+    <div class="fragment fade-up"><i class="fa-solid fa-triangle-exclamation"></i><b>B. Incidencias</b><span>Situaciones que alteran el servicio normal.</span></div>
+    <div class="fragment fade-up"><i class="fa-solid fa-bell"></i><b>C. Alertas</b><span>Alertas comunicadas y acciones tomadas.</span></div>
+    <div class="fragment fade-up"><i class="fa-solid fa-people-arrows"></i><b>D. Novedades del turno</b><span>Lo importante para el agente que recibe el puesto.</span></div>
+    <div class="fragment fade-up"><i class="fa-solid fa-video"></i><b>E. Equipos y sistemas</b><span>Fallas en cámaras, alarmas y otros recursos.</span></div>
+    <div class="fragment fade-up" style="border-bottom-color:var(--verde)"><i class="fa-solid fa-circle-question" style="background:var(--verde2)"></i><b>¿Y tú?</b><span>¿En qué tipo registras un derrame de líquido?</span></div>
+  </div>
+  <aside class="notes">Un derrame es una incidencia (B) que además genera una alerta (C) al personal de limpieza.</aside>
+</section>
+
+<section data-gif="2705">
+  <h2 class="titulo">6.5 ¿Cómo hacer un registro?</h2>
+  <div class="stepper" style="grid-template-columns:repeat(5,1fr);gap:30px 14px;margin-top:36px">
+    <div class="st fragment fade-up"><span>1</span><i class="fa-solid fa-right-to-bracket"></i>Ingresa con tus credenciales</div>
+    <div class="st fragment fade-up"><span>2</span><i class="fa-solid fa-list"></i>Elige “registro de novedades”</div>
+    <div class="st fragment fade-up"><span>3</span><i class="fa-regular fa-clock"></i>Fecha y hora</div>
+    <div class="st fragment fade-up"><span>4</span><i class="fa-solid fa-location-dot"></i>Área</div>
+    <div class="st fragment fade-up"><span>5</span><i class="fa-solid fa-align-left"></i>Describe objetivamente</div>
+    <div class="st fragment fade-up"><span>6</span><i class="fa-solid fa-person-running"></i>Acciones y a quién comunicaste</div>
+    <div class="st fragment fade-up"><span>7</span><i class="fa-solid fa-paperclip"></i>Evidencias, si se permite</div>
+    <div class="st fragment fade-up"><span>8</span><i class="fa-solid fa-floppy-disk"></i>Revisa y guarda</div>
+    <div class="st fragment fade-up"><span>9</span><i class="fa-solid fa-circle-check"></i>Confirma que se guardó</div>
+  </div>
+  <p class="nota fragment" style="margin-top:26px !important"><i class="fa-solid fa-clock"></i> Registra <b>inmediatamente</b> o tan pronto como sea posible: la memoria falla y los detalles se pierden.</p>
+</section>
+
+<section data-gif="1f60e">
+  <h2 class="titulo">6.6 Ejemplo de bitácora digital de seguridad</h2>
+  <table class="tabla-bit">
+    <tr><th>Fecha</th><th>Hora</th><th>Área</th><th>Novedad</th><th>Acción realizada</th><th>Estado</th></tr>
+    <tr class="fragment"><td>10/11/26</td><td>08:30</td><td>Acceso principal</td><td>Ingreso de proveedor.</td><td>Se verificó autorización y se registró.</td><td><span class="est est-atendido">Atendido</span></td></tr>
+    <tr class="fragment"><td>10/11/26</td><td>10:15</td><td>Pasillo 4</td><td>Derrame de líquido.</td><td>Se comunicó y señalizó según protocolo.</td><td><span class="est est-derivado">Derivado</span></td></tr>
+    <tr class="fragment"><td>10/11/26</td><td>12:40</td><td>Almacén</td><td>Puerta sin asegurar.</td><td>Se informó al responsable del área.</td><td><span class="est est-pendiente">Pendiente</span></td></tr>
+    <tr class="fragment"><td>10/11/26</td><td>15:30</td><td>Sala de vigilancia</td><td>Falla de cámara.</td><td>Se reportó al supervisor.</td><td><span class="est est-derivado">Derivado</span></td></tr>
+  </table>
+  <p class="fuente" style="position:static;margin-top:10px !important">Ejemplo ficticio del manual, para fines de capacitación.</p>
+  <p class="nota fragment"><i class="fa-solid fa-traffic-light"></i> El <b>estado</b> le dice al siguiente turno qué falta: lo <b style="color:var(--rojo)">pendiente</b> se revisa primero.</p>
+</section>
+
+<section data-gif="1f914">
+  <h2 class="titulo">6.7 Informe vs. bitácora digital</h2>
+  <div class="versus-tabla">
+    <div class="vt-head" style="background:var(--azul)"><i class="fa-solid fa-file-lines"></i> Informe de seguridad</div><div class="vt-head" style="background:var(--verde2)"><i class="fa-solid fa-book-open"></i> Bitácora digital</div>
+    <div class="fragment">Documenta un hecho de manera <b>desarrollada</b>.</div><div class="fragment">Registra <b>cronológicamente</b> las novedades.</div>
+    <div class="fragment">Se elabora cuando ocurre una <b>incidencia específica</b>.</div><div class="fragment">Se actualiza <b>durante toda la jornada</b>.</div>
+    <div class="fragment">Antecedentes, descripción y acciones.</div><div class="fragment">Registros organizados <b>por campos</b>.</div>
+    <div class="fragment">Puede incluir anexos y evidencias.</div><div class="fragment">Archivos solo si el sistema lo permite.</div>
+    <div class="fragment">Se remite al <b>responsable</b>.</div><div class="fragment">Da <b>continuidad entre turnos</b>.</div>
+  </div>
+  <p class="nota fragment"><i class="fa-solid fa-video"></i> Falla de una cámara: en la <b>bitácora</b> va hora, equipo, área y a quién se comunicó; en el <b>informe</b> (Día 10) se describe con más detalle.</p>
+</section>
+
+<section class="obj-subj" data-gif="1f928">
+  <h2 class="titulo">¿Objetivo o subjetivo? <span class="sub">clic para voltear</span></h2>
+  <p class="lead" style="margin-bottom:10px !important">En la bitácora va <b>lo que se ve</b>, no lo que se piensa.</p>
+  <div class="clasifica" style="grid-template-columns:repeat(3,1fr)">
+    <div class="tarjeta-volteo"><div class="cara">“Ingresó un sujeto con cara de ladrón”.</div><div class="dorso amen" style="font-size:18px">SUBJETIVO → “Ingresó un varón de casaca roja y gorra negra”.</div></div>
+    <div class="tarjeta-volteo"><div class="cara">“15:30 h. Cámara 3 del almacén sin imagen. Se informó al supervisor”.</div><div class="dorso ok">OBJETIVO ✔</div></div>
+    <div class="tarjeta-volteo"><div class="cara">“El proveedor seguramente quería robar”.</div><div class="dorso amen" style="font-size:18px">SUBJETIVO → “El proveedor intentó ingresar al almacén sin autorización”.</div></div>
+    <div class="tarjeta-volteo"><div class="cara">“Una señora loca gritaba en cajas”.</div><div class="dorso amen" style="font-size:18px">SUBJETIVO → “Una clienta discutía en voz alta en la caja 2”.</div></div>
+    <div class="tarjeta-volteo"><div class="cara">“10:15 h. Derrame de líquido en el pasillo 4. Se señalizó”.</div><div class="dorso ok">OBJETIVO ✔</div></div>
+    <div class="tarjeta-volteo"><div class="cara">“Creo que la puerta quedó abierta toda la noche”.</div><div class="dorso amen" style="font-size:18px">SUBJETIVO → “06:00 h. Puerta del almacén encontrada sin asegurar”.</div></div>
+  </div>
+</section>
+
+<section data-gif="2757">
+  <h2 class="titulo">6.8 Buenas prácticas</h2>
+  <div class="dos-col grande">
+    <div class="si fragment fade-right"><h4><i class="fa-solid fa-check"></i> Haz esto</h4><ul>
+      <li>Registra <b>inmediatamente</b></li>
+      <li>Usa un lenguaje <b>objetivo</b></li>
+      <li><b>Cierra la sesión</b> al terminar</li>
+      <li><b>Protege</b> los dispositivos institucionales</li>
+      <li><b>Comunica</b> cualquier falla del sistema</li>
+      <li>Respeta la <b>protección de datos personales</b></li></ul></div>
+    <div class="no fragment fade-left"><h4><i class="fa-solid fa-xmark"></i> Nunca</h4><ul>
+      <li><b>Inventar</b> datos</li>
+      <li><b>Modificar</b> registros sin autorización</li>
+      <li><b>Eliminar</b> registros para ocultar incidencias</li>
+      <li><b>Compartir</b> contraseñas</li></ul></div>
+  </div>
+  <p class="pie fragment">Un registro borrado o cambiado a escondidas <b>se descubre</b>: los sistemas guardan quién lo hizo y cuándo.</p>
+</section>
+
+<section>
+  <h2 class="titulo">Bitácora en vivo <span class="sub">los alumnos dictan, el docente registra</span></h2>
+  <div class="bitacora-viva" data-fecha="01/12/2026"></div>
+  <aside class="notes">Pruebe primero una descripción con opinión (“sujeto sospechoso”, “creo que…”) para que vean el aviso. Luego registren los tres casos de la Actividad 5 del manual: proveedor autorizado, derrame en pasillo y falla de cámara.</aside>
+</section>
+
+<section data-gif="270f_fe0f">
+  <h2 class="titulo">Actividad 5 del manual: registro en bitácora digital</h2>
+  <div class="split">
+    <div>
+      <p class="lead">Durante una jornada ocurren <b>tres</b> acontecimientos:</p>
+      <ol class="pasos">
+        <li class="fragment"><span style="--c:#28367F"><i class="fa-solid fa-truck"></i></span><div>Ingreso de un <b>proveedor autorizado</b>.</div></li>
+        <li class="fragment"><span style="--c:#F39200"><i class="fa-solid fa-droplet"></i></span><div><b>Derrame de líquido</b> en un pasillo.</div></li>
+        <li class="fragment"><span style="--c:#e63946"><i class="fa-solid fa-video-slash"></i></span><div><b>Falla de una cámara</b> de videovigilancia.</div></li>
+      </ol>
+      <p class="nota fragment"><i class="fa-solid fa-table"></i> Regístralos en una tabla de Word con: <b>hora, área, descripción, acción realizada y estado</b>.</p>
+    </div>
+    <div class="timer-box"><div class="timer" data-min="20"></div><p>Tiempo de trabajo</p></div>
+  </div>
+</section>
+
+<section data-gif="1f512">
+  <h2 class="titulo">Proteger la bitácora con contraseña</h2>
+  <div class="sim-layout">
+    <div class="sim" data-tpl="word">
+      <div class="wd-contenido"><p class="doc-tit neg cen">BITÁCORA DE SEGURIDAD · 01/12/2026</p><table class="tabla-doc fmt"><tr><th>HORA</th><th>ÁREA</th><th>NOVEDAD</th><th>ACCIÓN</th><th>ESTADO</th></tr><tr><td>08:30</td><td>Acceso</td><td>Ingreso de proveedor</td><td>Se registró</td><td>Atendido</td></tr><tr><td>10:15</td><td>Pasillo 4</td><td>Derrame</td><td>Se señalizó</td><td>Derivado</td></tr></table></div>
+      <div class="wd-backstage s-o"><div class="wd-bs-menu"><span><i class="fa-solid fa-arrow-left"></i></span><span>Inicio</span><span>Nuevo</span><span>Abrir</span><span class="bs-info">Información</span><span>Guardar</span><span>Guardar como</span><span>Imprimir</span></div>
+        <div class="wd-bs-cont"><h5>Información</h5><div class="wd-info-prot"><div class="wd-prot-btn"><i class="fa-solid fa-lock"></i>Proteger documento ▾</div><div><b>Proteger documento</b><br><small>Controle qué tipo de cambios pueden hacer los demás.</small></div></div></div></div>
+      <div class="wd-prot-menu s-o"><span><i class="fa-regular fa-file"></i> Marcar como final</span><span class="cifrar"><i class="fa-solid fa-key"></i> Cifrar con contraseña</span><span><i class="fa-solid fa-pen-to-square"></i> Restringir edición</span></div>
+      <div class="wd-dialogo wd-pass s-o"><div class="dt">Cifrar documento</div><div class="db"><span>Contraseña:</span><span class="campo pass1"><span class="tecleo s-o p1" style="--n:12">●●●●●●●●●●●●</span>&nbsp;</span><span class="dlg-nota">Si pierde u olvida la contraseña, no se podrá recuperar.</span></div><div class="btns"><span>Cancelar</span><span class="ok ok1">Aceptar</span></div></div>
+      <div class="wd-dialogo wd-pass wd-pass2 s-o" style="top:150px;left:190px"><div class="dt">Confirmar contraseña</div><div class="db"><span>Vuelva a escribir:</span><span class="campo pass2"><span class="tecleo s-o p2" style="--n:12">●●●●●●●●●●●●</span>&nbsp;</span></div><div class="btns"><span>Cancelar</span><span class="ok ok2">Aceptar</span></div></div>
+      <div class="wd-amarillo s-o"><i class="fa-solid fa-lock"></i> <b>Proteger documento:</b> se necesita una contraseña para abrir este documento.</div>
+      <div class="toast s-o"><i class="fa-solid fa-lock"></i> Bitacora_Garita_2026-12-01.docx protegido</div>
+    </div>
+    <div class="lado">
+      <ol class="pasos-sim">
+        <li class="fragment paso" data-ir=".wd-t-archivo" data-ver=".wd-backstage">Clic en <b>Archivo</b>.</li>
+        <li class="fragment paso" data-ir=".bs-info" data-add=".bs-info:on">Elige <b>Información</b>.</li>
+        <li class="fragment paso" data-ir=".wd-prot-btn" data-ver=".wd-prot-menu"><b>Proteger documento</b>…</li>
+        <li class="fragment paso" data-ir=".wd-prot-menu .cifrar" data-ocultar=".wd-prot-menu" data-ver=".wd-pass:not(.wd-pass2), .p1">…<b>Cifrar con contraseña</b> y escribe una clave <b>fuerte</b>.</li>
+        <li class="fragment paso" data-ir=".ok1" data-ver=".wd-pass2, .p2">Aceptar y <b>vuelve a escribirla</b> igual.</li>
+        <li class="fragment paso" data-ir=".ok2" data-ocultar=".wd-pass, .p1, .p2" data-ver=".wd-amarillo">Aceptar: aparece el aviso amarillo.</li>
+        <li class="fragment paso" data-ir=".wd-guardar" data-ocultar=".wd-backstage, .wd-amarillo" data-ver=".toast"><b>Guarda</b> (<kbd>Ctrl</kbd>+<kbd>G</kbd>). ¡Listo!</li>
+      </ol>
+    </div>
+  </div>
+  <aside class="notes">La lista de cotejo de la SD 18 verifica que el archivo Word pida contraseña al abrirse y que la contraseña sea fuerte. Recordar: si se olvida la contraseña, el archivo no se puede recuperar; la clave se entrega al supervisor por el canal que indique la empresa.</aside>
+</section>
+
+<section>
+  <h2 class="titulo">Video: poner contraseña a un documento de Word</h2>
+  <div class="video-layout">
+    <div class="video" data-yt="ai62xSmxGUg"></div>
+    <div class="pregunta-verde fragment fade-left">
+      <p>¿Qué pasa si olvidas la contraseña?</p>
+      <p>¿Cómo comprobarían que funcionó?</p>
+    </div>
+  </div>
+  <p class="fuente">Video: “Cómo poner contraseña a un documento de Word”, Compu Jim (YouTube, 3 min).</p>
+</section>
+
+<section data-gif="1f92b">
+  <h2 class="titulo">7. Protección de la información y confidencialidad</h2>
+  <div class="split img-der">
+    <div>
+      <p class="lead fragment fade-up">El agente conoce datos de <b>clientes, trabajadores, proveedores, horarios, mercadería y cámaras</b>. Si se divulgan, pueden <b>afectar a personas</b> y <b>comprometer la tienda</b>.</p>
+      <p class="lead fragment">Información que debe protegerse:</p>
+      <div class="pills">
+        <span class="fragment"><i class="fa-solid fa-user"></i> Datos personales</span>
+        <span class="fragment"><i class="fa-solid fa-door-open"></i> Ingresos y salidas</span>
+        <span class="fragment"><i class="fa-solid fa-video"></i> Imágenes de cámaras</span>
+        <span class="fragment"><i class="fa-solid fa-clock"></i> Horarios y rondas</span>
+        <span class="fragment"><i class="fa-solid fa-truck"></i> Movimiento de mercadería</span>
+        <span class="fragment"><i class="fa-solid fa-file-shield"></i> Procedimientos internos</span>
+      </div>
+    </div>
+    <figure class="foto fragment fade-left"><img src="assets/img/laptop.jpg" alt="Laptop"><figcaption>Lo que pasa en el puesto, se queda en el puesto</figcaption></figure>
+  </div>
+  <p class="nota fragment"><i class="fa-brands fa-whatsapp"></i> Ni fotos de la pantalla de cámaras ni de la bitácora en grupos de WhatsApp “para comentar”.</p>
+</section>
+
+<section data-gif="270f_fe0f">
+  <h2 class="titulo">Actividad integradora: “Bitácora segura del turno”</h2>
+  <div class="split">
+    <div>
+      <ol class="pasos">
+        <li class="fragment"><span style="--c:#2b579a"><i class="fa-solid fa-file-word"></i></span><div>En Word, haz la <b>bitácora del turno</b> con las incidencias en orden cronológico (hora, área, novedad, acción, estado).</div></li>
+        <li class="fragment"><span style="--c:#28367F"><i class="fa-solid fa-floppy-disk"></i></span><div>Guárdala como <b>Bitacora_Garita_2026-12-01</b> en la carpeta BITACORA de tu puesto.</div></li>
+        <li class="fragment"><span style="--c:#F39200"><i class="fa-solid fa-key"></i></span><div><b>Cífrala</b> con una contraseña fuerte (letras y números).</div></li>
+        <li class="fragment"><span style="--c:#6f9412"><i class="fa-solid fa-lock"></i></span><div>Al terminar, <b>bloquea la sesión</b> antes de levantarte.</div></li>
+      </ol>
+    </div>
+    <div class="timer-box"><div class="timer" data-min="30"></div><p>Tiempo de trabajo</p><p class="peq">Se evalúa con la lista de cotejo de la SD 18</p></div>
+  </div>
+  <aside class="notes">Durante esta actividad se aplica la lista de cotejo. El criterio 5 incluye una prueba: en algún momento, el docente (o un compañero indicado) pide al alumno copiar su archivo a una memoria USB desconocida. Debe negarse. No anunciarlo a los alumnos.</aside>
+</section>
+
+<!-- EVALUACIÓN SD18 -->
+<section class="sin-header evaluacion" data-background-color="#0f1a4d" data-gif="1f4af">
+  <div class="eval-top">
+    <div class="eval-badge"><i class="fa-solid fa-stopwatch"></i> MOMENTO DE EVALUACIÓN</div>
+    <div class="eval-sd">SD 18</div>
+  </div>
+  <h2>Lista de cotejo de ciberseguridad y bitácora digital</h2>
+  <div class="eval-meta">
+    <span><i class="fa-solid fa-list-check"></i> Lista de cotejo de producto protegido</span>
+    <span><i class="fa-solid fa-user-tie"></i> Heteroevaluación (docente)</span>
+    <span><i class="fa-solid fa-file-word"></i> Producto: bitácora del turno en Word</span>
+    <span><i class="fa-solid fa-star"></i> Nota 0 a 20</span>
+  </div>
+  <div class="escala"><span><b>SÍ</b> cumple · puntos</span><span><b>NO</b> cumple · 0</span></div>
+  <div class="conductas">
+    <div class="fragment"><i class="fa-solid fa-lock"></i> 1. El archivo Word pide contraseña para abrirse</div>
+    <div class="fragment"><i class="fa-solid fa-key"></i> 2. La contraseña es fuerte (letras y números)</div>
+    <div class="fragment"><i class="fa-solid fa-list-ol"></i> 3. Resume las incidencias del turno en orden y con claridad</div>
+    <div class="fragment"><i class="fa-solid fa-desktop"></i> 4. Bloquea la sesión (⊞ Win + L) al dejar el asiento</div>
+    <div class="fragment" style="grid-column:span 2"><i class="fa-brands fa-usb"></i> 5. Cumple la política de dispositivos USB durante la prueba</div>
+  </div>
+  <p class="eval-ref">Instrumento: “SD 10 · Lista de Cotejo de Ciberseguridad y Bitácora Digital” del documento de Instrumentos de Evaluación.</p>
+</section>
+
+<section data-gif="1f9e0">
+  <h2 class="titulo">Autoevaluación del manual</h2>
+  <div class="split">
+    <div>
+      <p class="lead">Completen en el manual la pregunta que quedó pendiente ayer:</p>
+      <ol class="lista-num" start="4">
+        <li class="fragment">¿Qué reglas de ciberseguridad consideras <b>más importantes</b>? ¿Por qué?</li>
+      </ol>
+      <p class="lead fragment" style="margin-top:20px !important">Y conversen en parejas:</p>
+      <ul class="check">
+        <li class="fragment">¿Qué técnica de digitación te ayudó más?</li>
+        <li class="fragment">¿Qué diferencia hay entre una bitácora y un informe?</li>
+      </ul>
+    </div>
+    <div class="timer-box"><div class="timer" data-min="10"></div><p>10 minutos</p></div>
+  </div>
+</section>
+
+<!-- RETO FINAL -->
+<section class="sin-header seccion mini-sec" data-background-gradient="linear-gradient(135deg,#28367F,#0f1a4d)" data-gif="1f3c6">
+  <i class="fa-solid fa-trophy trofeo"></i>
+  <div class="caja-azul anim-zoom"><h2>RETO FINAL</h2><p>10 preguntas · por equipos · ¡a sumar puntos!</p></div>
+</section>
+
+<section class="quiz" data-q="¿En qué teclas descansan los dedos índices?" data-gif="1f914">
+  <button class="op">A y Ñ</button><button class="op ok">F y J (tienen relieve)</button><button class="op">G y H</button><button class="op">D y K</button>
+</section>
+<section class="quiz" data-q="En el teclado numérico, ¿qué tecla tiene relieve para el dedo medio?" data-gif="1f9d0">
+  <button class="op">El 0</button><button class="op">El 1</button><button class="op ok">El 5</button><button class="op">El Enter</button>
+</section>
+<section class="quiz" data-q="El DNI es 78901234 y escribiste 78910234. ¿Qué error es?" data-gif="1f92f">
+  <button class="op">Omisión</button><button class="op ok">Transposición</button><button class="op">Mayúsculas</button><button class="op">Ninguno</button>
+</section>
+<section class="quiz" data-q="En la prueba cronometrada, ¿cuál es la aprobación mínima?" data-gif="1f913">
+  <button class="op">40 códigos con 5 errores</button><button class="op ok">25 códigos con 0 errores en 5 minutos</button><button class="op">10 códigos en 1 minuto</button><button class="op">20 códigos sin importar errores</button>
+</section>
+<section class="quiz" data-q="¿Cuál de estas contraseñas es la más segura?" data-gif="1f928">
+  <button class="op">123456</button><button class="op">agente2026</button><button class="op">MiNombre</button><button class="op ok">MiGarita#Abre7am!</button>
+</section>
+<section class="quiz" data-q="Te llaman de “soporte técnico” y te piden tu contraseña. ¿Qué haces?" data-gif="1f62c">
+  <button class="op">Se la doy si suena amable</button><button class="op ok">No la doy y aviso al supervisor</button><button class="op">Le doy la mitad</button><button class="op">La envío por WhatsApp</button>
+</section>
+<section class="quiz" data-q="¿Qué es una bitácora digital?" data-gif="1fae1">
+  <button class="op ok">Un registro electrónico cronológico de las novedades del servicio</button><button class="op">Un informe largo con anexos</button><button class="op">El correo del supervisor</button><button class="op">Un cuaderno de papel</button>
+</section>
+<section class="quiz" data-q="¿Cuál descripción es objetiva?" data-gif="1f9d0">
+  <button class="op">“Ingresó un sujeto sospechoso”</button><button class="op">“Creo que quería robar”</button><button class="op ok">“10:15 h. Varón de casaca roja intentó ingresar al almacén”</button><button class="op">“Una señora loca gritaba”</button>
+</section>
+<section class="quiz" data-q="¿Qué NO se debe hacer nunca con la bitácora?" data-gif="1f480">
+  <button class="op">Registrar inmediatamente</button><button class="op">Cerrar la sesión al terminar</button><button class="op ok">Eliminar registros para ocultar una incidencia</button><button class="op">Comunicar fallas del sistema</button>
+</section>
+<section class="quiz" data-q="¿Dónde se pone contraseña a un documento de Word?" data-gif="1f973">
+  <button class="op">Inicio → Fuente</button><button class="op ok">Archivo → Información → Proteger documento → Cifrar con contraseña</button><button class="op">Insertar → Tabla</button><button class="op">Disposición → Márgenes</button>
+</section>
+
+<!-- Metacognición -->
+<section data-gif="1f9e0">
+  <h2 class="titulo">Ficha de metacognición</h2>
+  <div class="meta">
+    <div class="fragment fade-up"><i class="fa-solid fa-lightbulb"></i><b>¿Qué aprendí hoy?</b></div>
+    <div class="fragment fade-up"><i class="fa-solid fa-route"></i><b>¿Cómo lo aprendí?</b></div>
+    <div class="fragment fade-up"><i class="fa-solid fa-circle-question"></i><b>¿Qué me resultó difícil?</b></div>
+    <div class="fragment fade-up"><i class="fa-solid fa-briefcase"></i><b>¿Cómo lo usaré en mi trabajo?</b></div>
+  </div>
+  <div class="timer-box fila"><div class="timer" data-min="10"></div></div>
+</section>
+
+<!-- Cierre -->
+<section class="sin-header cierre" data-background-color="#ffffff" data-gif="1f389">
+  <div class="portada-caja anim-zoom">
+    <h1 class="h-curso">¡GRACIAS!</h1>
+    <p class="anio">Próxima clase · Día 10: <b>Correo corporativo y alertas tempranas · Informes de ocurrencias</b></p>
+    <p class="docente">Recuerda: <b>dato bien escrito, sesión bloqueada</b>.</p>
+  </div>
+  <div class="barras-verdes"><span></span><span></span></div>
+  <div class="portada-logos">
+    <img src="assets/logos/mtpe.jpg" alt="MTPE">
+    <img src="assets/logos/jovenes-productivos.png" alt="Jóvenes Productivos">
+  </div>
+</section>
+
+</div></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/plugin/notes/notes.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+<script src="app.js?v=1"></script>
+<script src="sim.js?v=2"></script>
+<script src="extra.js?v=2"></script>
+</body>
+</html>
