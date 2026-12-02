@@ -1,0 +1,30 @@
+[
+ {
+  "file": "img/camara-techo.jpg",
+  "title": "Cctv Camera",
+  "creator": "Alex Knight",
+  "license": "CC CC0 1.0",
+  "src": "https://stocksnap.io/photo/cctv-camera-1VZ50RICYR"
+ },
+ {
+  "file": "img/monitoreo.jpg",
+  "title": "The Control Room",
+  "creator": "IceNineJon",
+  "license": "CC BY-NC-ND 2.0",
+  "src": "https://www.flickr.com/photos/51267780@N00/5555579545"
+ },
+ {
+  "file": "img/radio-portatil.jpg",
+  "title": "Retevis RT49P GMRS version",
+  "creator": "CaioCastro34",
+  "license": "CC BY-SA 4.0",
+  "src": "https://commons.wikimedia.org/wiki/File:Retevis_RT49P_GMRS_version.jpg"
+ },
+ {
+  "file": "img/seguridad-radio.jpg",
+  "title": "Security",
+  "creator": "John Loo",
+  "license": "CC BY 2.0",
+  "src": "https://www.flickr.com/photos/johnloo/5822571460"
+ }
+]
